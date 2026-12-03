@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-flat-platforms
-description: Giving every platform module one build.gradle and one src/ at its root, removing the 26.3/ version folders and the {module}.gradle scripts, and releasing 0.13.2.
+name: "One Build File Per Platform Module Task Record"
+description: "Giving every platform module one build.gradle and one src/ at its root, removing the 26.3/ version folders and the {module}.gradle scripts, and releasing 0.13.2."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: one build file per platform module
+# One Build File Per Platform Module Task Record
 
 **Status:** done
 
@@ -18,7 +21,7 @@ had already asked for every branch to be opened as a pull request and rebase-mer
 
 ## What master looks like
 
-- Since 0.8.0 ([`latest-minecraft.md`](latest-minecraft.md)) each Minecraft-facing module is a
+- Since 0.8.0 ([[latest-minecraft]]) each Minecraft-facing module is a
   folder of shared sources with one version subproject, `platforms/{module}/26.3/`, whose
   `build.gradle` applies `../{module}.gradle` and through it `../../minecraft.gradle`.
 - `minecraft.gradle` reads the Minecraft version from the folder name and finds the catalog's

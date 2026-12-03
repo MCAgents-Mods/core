@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-artifact-names
-description: Renaming every core module's jar base name to MCAgentsCore{Module} and its Maven artifact id to mcagents-core-{module}, and publishing all six modules.
+name: "Artifact Names Task Record"
+description: "Renaming every core module's jar base name to MCAgentsCore{Module} and its Maven artifact id to mcagents-core-{module}, and publishing all six modules."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: artifact names
+# Artifact Names Task Record
 
 **Status:** done — pull requests #9 and #10 merged in order by rebase
 

@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-api-wiki
-description: Splitting core's one-page API reference into wiki/api/, one page per scope, so an agent reads only the API it is about to use, and releasing 0.5.3 with it.
+name: "API Wiki Task Record"
+description: "Splitting core's one-page API reference into wiki/api/, one page per scope, so an agent reads only the API it is about to use, and releasing 0.5.3 with it."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: API wiki
+# API Wiki Task Record
 
 **Status:** done once the pull requests below merge and the Publish run tags `v0.5.3`
 

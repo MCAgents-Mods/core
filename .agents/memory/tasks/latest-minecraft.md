@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-latest-minecraft
-description: Dropping Minecraft 26.2 so core supports only the latest release (26.3), removing the Minecraft suffix from project and artifact ids, and releasing 0.8.0.
+name: "Only the Latest Minecraft Version Task Record"
+description: "Dropping Minecraft 26.2 so core supports only the latest release (26.3), removing the Minecraft suffix from project and artifact ids, and releasing 0.8.0."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: only the latest Minecraft version
+# Only the Latest Minecraft Version Task Record
 
 **Status:** done in core once the pull requests below merge and Release makes `v0.8.0` with three jars; agents, chat and the template follow in their own repositories
 
@@ -20,7 +23,7 @@ project's shared files.
 ## Decisions
 
 - **Only the latest Minecraft release, permanently.** See
-  [`../decisions/minecraft-latest-only.md`](../decisions/minecraft-latest-only.md).
+  [[0001-minecraft-latest-only]].
 - **The per-version layout stays, with 26.3 as its only entry.** `platforms/{module}/26.3/`
   keeps its `build.gradle`, `RectangleSubmitter`, `AttackListener` and Forge `pack.mcmeta`, so
   moving to the next release renames a folder rather than rewriting the build.

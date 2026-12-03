@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-hologram
-description: Adding the in-game hologram framework to core, removing the web console, and releasing 0.6.0 with it.
+name: "Hologram Task Record"
+description: "Adding the in-game hologram framework to core, removing the web console, and releasing 0.6.0 with it."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: Hologram
+# Hologram Task Record
 
 **Status:** done once the pull requests below merge and the Publish run tags `v0.6.0`
 

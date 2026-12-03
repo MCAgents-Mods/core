@@ -1,10 +1,12 @@
 ---
-name: memory-tasks-discovery-protocol-extraction
-description: Task record for extracting the discovery protocol into its own rule — why it was duplicated, and which six copies were kept on purpose.
-status: done
+name: "Extract the Discovery Protocol into its Own Rule Task Record"
+description: "Task record for extracting the discovery protocol into its own rule — why it was duplicated, and which six copies were kept on purpose."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task — Extract the Discovery Protocol Into Its Own Rule
+# Extract the Discovery Protocol into its Own Rule Task Record
 
 **Goal.** The discovery protocol had been pasted verbatim into ~20 files per repository,
 including ones it had nothing to do with — `no-session-links.md`, `versioning.md`,

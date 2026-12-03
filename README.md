@@ -40,12 +40,9 @@ wants and replays it.
 - Holograms: panels a mod opens in the world in front of the player, who aims and
   clicks, holds Z to move them, and leaves them behind beyond two chunks. See
   [`wiki/api/hologram.md`](wiki/api/hologram.md).
-- An agent instruction set under `.agents/` — placement rules, git conventions,
-  task workflow, and the creator agents that maintain the trees.
-- A documentation tree under `wiki/` for people, and an agent-facing knowledge and
-  memory tree under `.agents/wiki/` and `.agents/memory/`.
-- A centralized index tree in `.agents/index/` so a file can be found by reading a few
-  small tables instead of scanning the repository.
+- Agent documentation: `AGENTS.md` is the entry point, and `.agents/` holds the
+  agent docs, skills, current state, history and decisions, written for AI agents.
+- A documentation tree under `wiki/` for people.
 
 ## Quick start
 
@@ -71,13 +68,10 @@ details: [`wiki/environments/setup.md`](wiki/environments/setup.md).
 - [`wiki/environments/setup.md`](wiki/environments/setup.md) — getting a working
   copy, and building, testing, and publishing it.
 
-The full map of the wiki is
-[`.agents/index/project-wiki-index.md`](.agents/index/project-wiki-index.md).
-
 ## Working with agents
 
-Start at [`AGENTS.md`](AGENTS.md) — the entry point, the auto-activation contract, and
-the trigger table for the instruction set in `.agents/`.
+Start at [`AGENTS.md`](AGENTS.md) — the entry point for AI agents, which links to the
+agent docs, skills, state and history in `.agents/`.
 
 ## License
 

@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-release-workflow
-description: Adding the Release workflow, which attaches the Forge, Fabric and NeoForge mod jars to the GitHub release of each v{version} tag, and releasing 0.6.1 with it.
+name: "Release Workflow Task Record"
+description: "Adding the Release workflow, which attaches the Forge, Fabric and NeoForge mod jars to the GitHub release of each v{version} tag, and releasing 0.6.1 with it."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: Release workflow
+# Release Workflow Task Record
 
 **Status:** done once the pull requests below merge and the Release run makes `v0.6.1`
 

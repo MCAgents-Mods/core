@@ -185,8 +185,8 @@ git push -u origin docs/my-change
 ```
 
 Then open one pull request for the branch. The branch types, commit message
-format, pull request title and body rules, and the merge procedure are defined in
-`.agents/` — start from [`../../AGENTS.md`](../../AGENTS.md).
+format, pull request title and body rules, and the merge procedure are described for
+agents in `.agents/conventions/git-workflow.md` — start from [`../../AGENTS.md`](../../AGENTS.md).
 
 ## Environment variables
 

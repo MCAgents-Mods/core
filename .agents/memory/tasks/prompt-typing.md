@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-prompt-typing
-description: Making typed text reach a hologram's prompt box again on Minecraft 26.3, where the game hands characters only to a screen that asks for text input, and releasing it as a patch.
+name: "Typing into a Hologram's Prompt on 26.3 Task Record"
+description: "Making typed text reach a hologram's prompt box again on Minecraft 26.3, where the game hands characters only to a screen that asks for text input, and releasing it as a patch."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: typing into a hologram's prompt on 26.3
+# Typing into a Hologram's Prompt on 26.3 Task Record
 
 **Status:** done
 

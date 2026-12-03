@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-config-paths
-description: Moving every file core keeps on disk into MCAgents/core/ — settings, the global model and the credential file — moving a player's old files there on first start, and releasing 0.14.0.
+name: "Core's Files in MCAgents/core/ Task Record"
+description: "Moving every file core keeps on disk into MCAgents/core/ — settings, the global model and the credential file — moving a player's old files there on first start, and releasing 0.14.0."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: core's files in MCAgents/core/
+# Core's Files in MCAgents/core/ Task Record
 
 **Status:** done (2026-10-22), released as 0.14.0
 
