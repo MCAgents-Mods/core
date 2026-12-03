@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-forge-pack-metadata
-description: Adding pack.mcmeta to core's Forge jar, without which Forge 26.2 refuses the jar's resources and crashes on world creation, and releasing 0.5.2 with it.
+name: "Forge Pack Metadata Task Record"
+description: "Adding pack.mcmeta to core's Forge jar, without which Forge 26.2 refuses the jar's resources and crashes on world creation, and releasing 0.5.2 with it."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: Forge pack metadata
+# Forge Pack Metadata Task Record
 
 **Status:** done once the pull requests below merge and the Publish run tags `v0.5.2`
 

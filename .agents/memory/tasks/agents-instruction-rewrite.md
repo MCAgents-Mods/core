@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-agents-instruction-rewrite
-description: Re-writing the agent instruction system against the connector-served shared set — what was removed, what was kept, and why.
+name: "Agent Instruction Rewrite Task Record"
+description: "Re-writing the agent instruction system against the connector-served shared set — what was removed, what was kept, and why."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Agent Instruction Rewrite
+# Agent Instruction Rewrite Task Record
 
 **Goal.** Re-write this repository's agent instruction system against the LXAgents
 shared instruction set served by the `lxagents-agents-base` MCP connector. The

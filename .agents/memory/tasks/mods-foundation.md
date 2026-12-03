@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-mods-foundation
-description: Turning core into the foundation for MCAgents-Mods — Bukkit removed, the io.github.mcagentsmods namespace, one jar per mod loader, the shared language model client, and the web page registry.
+name: "Core Becomes the Mods Foundation Task Record"
+description: "Turning core into the foundation for MCAgents-Mods — Bukkit removed, the io.github.mcagentsmods namespace, one jar per mod loader, the shared language model client, and the web page registry."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: core becomes the mods foundation
+# Core Becomes the Mods Foundation Task Record
 
 **Status:** done — pull requests #1 to #8 merged in order by rebase
 

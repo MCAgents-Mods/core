@@ -1,10 +1,12 @@
 ---
-name: memory-tasks-agents-setup
-description: Task record for the agent instruction, knowledge, and memory system — what was built, the decisions behind it, and what was left out.
-status: done
+name: "Agent Instruction, Knowledge, and Memory System Task Record"
+description: "Task record for the agent instruction, knowledge, and memory system — what was built, the decisions behind it, and what was left out."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task — Agent Instruction, Knowledge, and Memory System
+# Agent Instruction, Knowledge, and Memory System Task Record
 
 **Goal.** Bring `MCAgents/core` onto the centralized agent architecture: one flat
 index folder, a separate agent wiki, and a committed memory tree — replacing the

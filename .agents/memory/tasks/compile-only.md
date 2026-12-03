@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-compile-only
-description: Replacing every implementation dependency in the loader modules with compileOnly plus a dev-client runtimeOnly twin, without changing a jar, and releasing 0.11.1.
+name: "CompileOnly Instead of Implementation Task Record"
+description: "Replacing every implementation dependency in the loader modules with compileOnly plus a dev-client runtimeOnly twin, without changing a jar, and releasing 0.11.1."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: compileOnly instead of implementation
+# CompileOnly Instead of Implementation Task Record
 
 **Status:** done
 

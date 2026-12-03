@@ -1,10 +1,12 @@
 ---
-name: memory-tasks-no-session-links
-description: Task record for making the no-session-links rule universal — what was threaded where, and the two judgement calls behind it.
-status: done
+name: "Universal No-Session-Links Rule Task Record"
+description: "Task record for making the no-session-links rule universal — what was threaded where, and the two judgement calls behind it."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task — Universal No-Session-Links Rule
+# Universal No-Session-Links Rule Task Record
 
 **Goal.** Make `.agents/rules/no-session-links.md` hold for *any* agent or harness, not
 just the one that wrote it, and thread the rule through every instruction that could

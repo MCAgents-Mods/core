@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-hologram-forms
-description: Adding the form panel so every agents menu button can open a hologram instead of a flat screen, turning core's own Settings into one, and releasing 0.12.0.
+name: "Forms on Holograms Task Record"
+description: "Adding the form panel so every agents menu button can open a hologram instead of a flat screen, turning core's own Settings into one, and releasing 0.12.0."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: forms on holograms
+# Forms on Holograms Task Record
 
 **Status:** done
 

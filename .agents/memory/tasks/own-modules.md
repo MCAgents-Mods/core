@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-own-modules
-description: Making each loader module declare core's own submodules with implementation, keeping the loader and Fabric API compileOnly, without changing a jar, and releasing 0.13.1.
+name: "Loader Modules Implement Their Own Submodules Task Record"
+description: "Making each loader module declare core's own submodules with implementation, keeping the loader and Fabric API compileOnly, without changing a jar, and releasing 0.13.1."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: loader modules implement their own submodules
+# Loader Modules Implement Their Own Submodules Task Record
 
 **Status:** done
 
@@ -18,7 +21,7 @@ rebase-merged in order.
 
 ## What master looks like
 
-- Since 0.11.1 ([`compile-only.md`](compile-only.md)) the Fabric, Forge and NeoForge modules
+- Since 0.11.1 ([[compile-only]]) the Fabric, Forge and NeoForge modules
   declare `tool`, `api`, `common`, `shared` and `client` as `compileOnly` with a `runtimeOnly`
   twin, and Fabric Loader, Fabric API and Forge the same way.
 - The jar task merges core's own modules by their outputs; no configuration decides what a jar

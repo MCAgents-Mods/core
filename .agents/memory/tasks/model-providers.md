@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-model-providers
-description: Routing each request to the provider the player picked, custom providers, and the global model every task falls back to; released as 0.13.0.
+name: "Model Providers and the Global Model Task Record"
+description: "Routing each request to the provider the player picked, custom providers, and the global model every task falls back to; released as 0.13.0."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: model providers and the global model
+# Model Providers and the Global Model Task Record
 
 **Status:** done (2026-10-17), released as 0.13.0
 

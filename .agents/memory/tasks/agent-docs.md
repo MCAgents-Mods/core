@@ -44,3 +44,16 @@ Part of a coordinated change with `chat` and `template`, which merge after this 
 ### Task 1 — plan/agent-docs
 
 Created this record with the confirmed task list. Nothing else changed.
+
+### Task 2 — docs/agent-docs
+
+Rebuilt `AGENTS.md` as the entry index and wrote the new `.agents/` layout: `architecture/`,
+`platforms/`, `build/`, `ci/`, `conventions/`, `documentation/`, seven skills, `state/`,
+`history/` (a baseline entry and this change) and four decision records. Removed
+`.agents/index/`, `.agents/rules/`, `.agents/wiki/`, `.agents/knowledge/`,
+`.agents/memory/state/` and `.agents/memory/decisions/`. Brought every task record's
+frontmatter and title to the new rules, repointed their links, and listed them in
+`tasks-overview.md`. `README.md`, `wiki/information/overview.md` and
+`wiki/environments/setup.md` now describe the new layout, and `.gitignore` ignores `.mcp.json`
+and `mcps/`. The release task depends on [[release-logs]] and [[project-status]] carrying the
+version.

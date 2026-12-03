@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-code-cleanup
-description: Splitting core's two largest mixed-purpose classes, registering the /agents command on dedicated servers behind permission level 4, and releasing 0.15.0.
+name: "Code Cleanup and Command Permissions Task Record"
+description: "Splitting core's two largest mixed-purpose classes, registering the /agents command on dedicated servers behind permission level 4, and releasing 0.15.0."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: code cleanup and command permissions
+# Code Cleanup and Command Permissions Task Record
 
 **Status:** done (2026-10-30), released as 0.15.0
 

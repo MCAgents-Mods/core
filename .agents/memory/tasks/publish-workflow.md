@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-publish-workflow
-description: Adding the Publish GitHub Actions workflow, which tests, publishes and tags a release when a new project-version lands on master, and shipping 0.5.0 through it.
+name: "Publish Workflow Task Record"
+description: "Adding the Publish GitHub Actions workflow, which tests, publishes and tags a release when a new project-version lands on master, and shipping 0.5.0 through it."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: Publish workflow
+# Publish Workflow Task Record
 
 **Status:** done once the pull requests below merge and the first Publish run tags `v0.5.0`
 

@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-multi-hologram
-description: Letting several holograms stand in the world at once, adding the pick list panel and transcript buttons that chat's session picker needs, and releasing 0.11.0.
+name: "Several Holograms at Once Task Record"
+description: "Letting several holograms stand in the world at once, adding the pick list panel and transcript buttons that chat's session picker needs, and releasing 0.11.0."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: several holograms at once
+# Several Holograms at Once Task Record
 
 **Status:** done
 

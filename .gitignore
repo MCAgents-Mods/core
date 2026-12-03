@@ -47,3 +47,9 @@ Thumbs.db
 # Development game directories the loader toolchains create for their run tasks.
 run/
 run-data/
+
+# --- [ MCP servers ] ---
+# .mcp.json carries an env block a server's credentials end up in; mcps/ holds
+# MCP server checkouts. Neither is committed.
+.mcp.json
+mcps/

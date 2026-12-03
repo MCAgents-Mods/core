@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-change-propagation-promotion
-description: Deleting the local change-propagation rule once the shared set grew its own — the shadowing problem, the merge gate, and what replaced it.
+name: "Drop the Local Change-propagation Rule Task Record"
+description: "Deleting the local change-propagation rule once the shared set grew its own — the shadowing problem, the merge gate, and what replaced it."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: Drop the local change-propagation rule
+# Drop the Local Change-propagation Rule Task Record
 
 **Status:** branch pushed, blocked on the shared release — must not merge yet
 
@@ -12,7 +15,7 @@ description: Deleting the local change-propagation rule once the shared set grew
 **What happened.** The shared set gained `rules/change-propagation.md` in its `0.3.0`
 release. This repository has carried a local rule of the same `name` since the original
 instruction generation, and two earlier task records
-([`agents-setup.md`](agents-setup.md), [`agents-instruction-rewrite.md`](agents-instruction-rewrite.md))
+([[agents-setup]], [[agents-instruction-rewrite]])
 both note that it was *kept local although its content was arguably universal*. That
 question is now settled upstream, so the local copy is deleted.
 

@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-minecraft-26-3
-description: Building every loader jar for both Minecraft 26.2 and 26.3, one Gradle subproject per Minecraft version, and releasing 0.7.0 with it.
+name: "Minecraft 26.3, Keeping 26.2 Task Record"
+description: "Building every loader jar for both Minecraft 26.2 and 26.3, one Gradle subproject per Minecraft version, and releasing 0.7.0 with it."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: Minecraft 26.3, keeping 26.2
+# Minecraft 26.3, Keeping 26.2 Task Record
 
 **Status:** done in core once the pull requests below merge and Release makes `v0.7.0` with six jars; agents, chat and the template follow in their own repositories
 

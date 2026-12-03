@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-artifact-ids
-description: Dropping the repeated mcagents- from every published artifact id, publishing only the library modules and never the loader jars, and releasing 0.9.0 with it.
+name: "Shorter Artifact Ids, Library Modules Only Task Record"
+description: "Dropping the repeated mcagents- from every published artifact id, publishing only the library modules and never the loader jars, and releasing 0.9.0 with it."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: shorter artifact ids, library modules only
+# Shorter Artifact Ids, Library Modules Only Task Record
 
 **Status:** done once the pull requests below merge and Publish puts `core-*` 0.9.0 on GitHub
 Packages; agents, chat and the template follow in their own repositories

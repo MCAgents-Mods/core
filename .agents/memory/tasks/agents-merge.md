@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-agents-merge
-description: Folding the MCAgents agents mod into core — the tool module, the tool-calling agent, the menu G opens and its settings — so one foundation mod remains, and releasing it as a minor.
+name: "Merge the Agents Mod into Core Task Record"
+description: "Folding the MCAgents agents mod into core — the tool module, the tool-calling agent, the menu G opens and its settings — so one foundation mod remains, and releasing it as a minor."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: merge the agents mod into core
+# Merge the Agents Mod into Core Task Record
 
 **Status:** done
 

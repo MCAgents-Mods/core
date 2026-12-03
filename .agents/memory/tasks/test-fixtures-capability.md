@@ -1,16 +1,19 @@
 ---
-name: memory-tasks-test-fixtures-capability
-description: Fixing the capability name on mcagents-core-common's published test fixtures, which 0.5.0 shipped as common-test-fixtures, and releasing 0.5.1 with the fix.
+name: "Test-fixtures Capability Task Record"
+description: "Fixing the capability name on mcagents-core-common's published test fixtures, which 0.5.0 shipped as common-test-fixtures, and releasing 0.5.1 with the fix."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: test-fixtures capability
+# Test-fixtures Capability Task Record
 
 **Status:** done once the pull requests below merge and the Publish run tags `v0.5.1`
 
 ## The request
 
 On 2026-10-12, minutes after the Publish workflow shipped 0.5.0 (see
-[`publish-workflow.md`](publish-workflow.md)), the `chat` thread reported that a consumer
+[[publish-workflow]]), the `chat` thread reported that a consumer
 cannot use core's published test fixtures. `mcagents-core-common-0.5.0.module` gives the
 `testFixturesApiElements` and `testFixturesRuntimeElements` variants the capability
 `io.github.mcagentsmods:common-test-fixtures`, because Gradle derives it from the project

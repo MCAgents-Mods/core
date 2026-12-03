@@ -29,12 +29,12 @@ release, today 26.3, the only version core supports. What exists today is:
 | Path | What it is |
 |---|---|
 | `README.md` | Project overview and quick start. |
-| `AGENTS.md` | Entry point for agents: the auto-activation contract, the trigger table, and the reading order. |
+| `AGENTS.md` | Entry point for agents: a short summary of the repository and links into `.agents/`. |
 | `LICENSE` | MIT license, `Copyright (c) 2026 MCAgents`. |
 | `settings.gradle`, `build.gradle`, `gradle.properties` | The Gradle multi project build configuration. |
 | `gradlew`, `gradlew.bat`, `gradle/` | The Gradle wrapper and the version catalog. |
 | `tool/`, `api/`, `common/`, `platforms/` | The eight build modules — see [`modules.md`](modules.md). |
-| `.agents/` | The agent instruction set — rules, git conventions, planning, platform knowledge, prompts, creators — plus the index, agent-wiki, and memory trees. |
+| `.agents/` | Agent documentation: domain docs, skills, current state, history, decisions and task records. |
 | `wiki/` | This documentation tree. |
 | `.github/workflows/publish.yml` | The Publish workflow, which ships each new version from `master`. |
 | `.github/workflows/release.yml` | The Release workflow, which attaches the Forge, Fabric and NeoForge jars to each version's GitHub release. |
@@ -47,29 +47,19 @@ published, are on [`../environments/setup.md`](../environments/setup.md).
 
 ## How the repository is organized
 
-The project separates three kinds of content, and keeps them strictly apart:
+The project keeps two kinds of content apart:
 
-* **Instructions** — rules an agent follows — live under `.agents/`, one topic per
-  file, at `.agents/{folder}/{file}.md`.
-* **Documentation** — pages a human reads — live under `wiki/`, at
+* **Documentation** — pages a person reads — lives under `wiki/`, at
   `wiki/{folder}/{file-name}.md`. This page is one of them.
-* **Agent knowledge** — procedures and orientation written for agents rather than
-  people — lives under `.agents/wiki/{type}/{file-name}.md`. It links back here for
-  the underlying facts instead of repeating them.
-* **Agent memory** — task records, decisions, and the current state of the
-  repository — lives under `.agents/memory/{type}/{file-name}.md`.
+* **Agent documentation** — what an AI agent reads before working here — starts at
+  `AGENTS.md` and lives under `.agents/`: domain docs in folders named for the area they
+  cover, procedures in `.agents/skills/`, the current state in `.agents/state/`, an
+  append-only change record in `.agents/history/`, decisions in `.agents/decisions/`, and
+  one record per task in `.agents/memory/tasks/`. Agent files link to pages here instead of
+  repeating them.
 * **Overviews** — `README.md` and `AGENTS.md` — stay short and point elsewhere.
-  Detail is never left in them; it is moved down into `wiki/`.
-
-Navigation runs through a centralized index tree. Every index is a file in
-`.agents/index/`: the root router lists the indexes, and each index lists what its own
-scope contains. There is no `INDEX.md` anywhere in the repository. The point is that an
-agent can find the one file it needs by reading a few small tables, rather than loading
-the whole repository. The map of this wiki is
-[`../../.agents/index/project-wiki-index.md`](../../.agents/index/project-wiki-index.md).
 
 ## Change logs
 
 Released versions are recorded under `wiki/logs/{Major}/{Minor}/{Patch}/`. The
-current version is `0.15.0` — see
-[`../../.agents/index/logs-index.md`](../../.agents/index/logs-index.md).
+current version is `0.15.0`. Each version's directory holds its `CHANGELOG.md`.
