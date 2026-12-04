@@ -65,7 +65,7 @@ updated: 2026-12-03
 
 ### Build, CI and Conventions
 
-- [Gradle Build](.agents/build/gradle-build.md): toolchain, catalog, scopes, generated paths.
+- [Gradle Build](.agents/gradle/gradle-build.md): toolchain, catalog, scopes, generated paths.
 - [GitHub Workflows](.agents/ci/github-workflows.md): Publish and Release.
 - [Repository Conventions](.agents/conventions/repository-conventions.md): standing rules for every change.
 - [Git Workflow](.agents/conventions/git-workflow.md): branches, commits, pull requests.
@@ -80,8 +80,8 @@ updated: 2026-12-03
 - [Maintain Agent Docs](.agents/skills/agent-docs/maintain-agent-docs.md): at the start and end of every task.
 - [Connect the Shared Instruction Server](.agents/skills/agent-docs/connect-shared-instructions.md): when `lxagents-agents-base` is not listed.
 - [Run a Task Chain](.agents/skills/workflow/run-a-task-chain.md): for every multi-step request.
-- [Build and Test](.agents/skills/build/build-and-test.md): before every pull request.
-- [Run a Dev Client](.agents/skills/build/run-dev-client.md): to see holograms or the menu.
+- [Build and Test](.agents/skills/gradle/build-and-test.md): before every pull request.
+- [Run a Dev Client](.agents/skills/gradle/run-dev-client.md): to see holograms or the menu.
 - [Release a Version](.agents/skills/release/release-a-version.md): the last task of a chain.
 - [Move to a New Minecraft Release](.agents/skills/platforms/move-minecraft-version.md): when a new release is out on every loader.
 

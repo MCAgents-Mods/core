@@ -48,7 +48,7 @@ Created this record with the confirmed task list. Nothing else changed.
 ### Task 2 — docs/agent-docs
 
 Rebuilt `AGENTS.md` as the entry index and wrote the new `.agents/` layout: `architecture/`,
-`platforms/`, `build/`, `ci/`, `conventions/`, `documentation/`, seven skills, `state/`,
+`platforms/`, `gradle/`, `ci/`, `conventions/`, `documentation/`, seven skills, `state/`,
 `history/` (a baseline entry and this change) and four decision records. Removed
 `.agents/index/`, `.agents/rules/`, `.agents/wiki/`, `.agents/knowledge/`,
 `.agents/memory/state/` and `.agents/memory/decisions/`. Brought every task record's
