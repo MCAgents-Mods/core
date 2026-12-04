@@ -9,7 +9,7 @@ date: 2026-12-03
 
 # Agent Docs Restructure Task Record
 
-**Status:** in progress (2026-12-03)
+**Status:** done (2026-12-04), released as 0.15.1
 
 ## The request
 
@@ -35,9 +35,9 @@ The owner asked for the work to proceed without questions, picking the recommend
 
 | # | Title | Branch | Files / areas | PR |
 |---|---|---|---|---|
-| 1 | Task record | `plan/agent-docs` | `.agents/memory/tasks/agent-docs.md` | |
-| 2 | Rebuild the agent docs | `docs/agent-docs` | `AGENTS.md`, `.agents/**`, `wiki/information/overview.md`, `wiki/environments/setup.md` | |
-| 3 | Release | `release/0.15.1` | `gradle.properties`, `wiki/logs/0/15/1/`, `.agents/**` state and logs | |
+| 1 | Task record | `plan/agent-docs` | `.agents/memory/tasks/agent-docs.md` | #81 |
+| 2 | Rebuild the agent docs | `docs/agent-docs` | `AGENTS.md`, `.agents/**`, `wiki/information/overview.md`, `wiki/environments/setup.md` | #82 |
+| 3 | Release | `release/0.15.1` | `gradle.properties`, `wiki/logs/0/15/1/`, `.agents/**` state and logs | #83 |
 
 Part of a coordinated change with `chat` and `template`, which merge after this repository.
 
@@ -57,3 +57,12 @@ frontmatter and title to the new rules, repointed their links, and listed them i
 `wiki/environments/setup.md` now describe the new layout, and `.gitignore` ignores `.mcp.json`
 and `mcps/`. The release task depends on [[release-logs]] and [[project-status]] carrying the
 version.
+
+A follow-up commit on the same branch moved `.agents/build/` and `.agents/skills/build/` to
+`gradle/`, because the repository's `**/build/` ignore rule had kept their files out.
+
+### Task 3 — release/0.15.1
+
+`project-version` 0.15.1, `wiki/logs/0/15/1/CHANGELOG.md` and its row in [[release-logs]],
+the version in `wiki/information/overview.md` and [[project-status]], the PR column above, and
+the history entry [[2026-12-04-release-0-15-1]]. Nothing is left open.
