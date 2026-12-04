@@ -62,4 +62,4 @@ The project keeps two kinds of content apart:
 ## Change logs
 
 Released versions are recorded under `wiki/logs/{Major}/{Minor}/{Patch}/`. The
-current version is `0.15.0`. Each version's directory holds its `CHANGELOG.md`.
+current version is `0.15.1`. Each version's directory holds its `CHANGELOG.md`.

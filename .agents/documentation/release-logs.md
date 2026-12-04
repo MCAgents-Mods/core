@@ -9,7 +9,7 @@ related:
   - "[[human-docs-map]]"
 source-paths:
   - wiki/logs/
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Release Logs
@@ -26,6 +26,7 @@ Every released version has a directory `wiki/logs/{Major}/{Minor}/{Patch}/` (num
 
 | Version | Directory | Summary |
 |---------|-----------|---------|
+| 0.15.1 | `wiki/logs/0/15/1/` | Documentation only: the agent docs in `AGENTS.md` and `.agents/` follow the new layout; the jars are unchanged. |
 | 0.15.0 | `wiki/logs/0/15/0/` | `/agents` on dedicated servers, hidden from and refused to everyone below permission level 4; the token rotation and the form drop-down split into classes of their own. |
 | 0.14.0 | `wiki/logs/0/14/0/` | Every file core keeps is in `MCAgents/core/`: settings, the global model and the key file, a server's too, moved there from their old places on first start; `ModFiles` moves any mod's files the same way. |
 | 0.13.2 | `wiki/logs/0/13/2/` | Build only: each platform module is one folder with one `build.gradle` and one `src/`, with no `26.3/` subproject, and the catalog names the Minecraft version; the jars are unchanged. |

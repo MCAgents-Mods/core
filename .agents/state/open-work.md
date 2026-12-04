@@ -3,14 +3,14 @@ name: Open Work
 description: Work that is in progress or planned for core, with the evidence for each item.
 tags:
   - agents/state
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Open Work
 
 ## In Progress
 
-- [ ] Release the agent docs restructure as 0.15.1: evidence [[agent-docs]].
+- None.
 
 ## Planned
 

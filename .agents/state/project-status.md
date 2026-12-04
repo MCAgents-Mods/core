@@ -3,13 +3,13 @@ name: Project Status
 description: Current state of core, including implemented capabilities, build and test health, versions, and the last change, as last verified.
 tags:
   - agents/state
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Project Status
 
 > [!abstract] Snapshot
-> Core 0.15.0 is released from `master`: the model API, the tool-calling agent, holograms, the agents menu on G and the `/agents` server command, built for Minecraft 26.3 on Forge, NeoForge and Fabric. The agent docs were rebuilt to the current layout on 2026-12-03.
+> Core 0.15.1 is released from `master`: the model API, the tool-calling agent, holograms, the agents menu on G and the `/agents` server command, built for Minecraft 26.3 on Forge, NeoForge and Fabric. The agent docs were rebuilt to the current layout on 2026-12-03.
 
 ## Implemented Capabilities
 
@@ -31,10 +31,10 @@ updated: 2026-12-03
 
 ## Versions and Environment
 
-- `project-version` 0.15.0 (`gradle.properties`).
+- `project-version` 0.15.1 (`gradle.properties`).
 - Java 25 toolchain; Gradle 9.7.1 (`gradle/wrapper/gradle-wrapper.properties`).
 - Minecraft 26.3, Fabric Loader 0.19.5, Fabric API 0.162.0+26.3, Fabric Loom 1.18.4, NeoForge 26.3.0.76, ModDevGradle 2.0.148, Forge 26.3-66.0.11, ForgeGradle 7.0.40, Gson 2.14.0, JUnit 6.1.3 (`gradle/libs.versions.toml`).
 
 ## Last Change
 
-- [[2026-12-03-update-agent-docs|2026-12-03 Update Agent Docs]]
+- [[2026-12-04-release-0-15-1|2026-12-04 Release 0.15.1]]
