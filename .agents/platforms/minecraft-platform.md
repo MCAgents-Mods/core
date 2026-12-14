@@ -52,4 +52,4 @@ A mod runs on a client (window and player) and on a dedicated server (neither). 
 ## Related
 
 - [[forge-loader|Forge Loader]]: Forge-only packaging and drawing details.
-- [[move-minecraft-version|Move to a New Minecraft Release]]: the procedure for a version change.
+- [Move to a New Minecraft Release](../skills/move-minecraft-version/SKILL.md): the procedure for a version change.

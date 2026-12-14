@@ -5,7 +5,7 @@ tags:
   - agents/domain
   - area/build
 related:
-  - "[[build-and-test]]"
+  - "[Build and Test](../skills/build-and-test/SKILL.md)"
   - "[[module-layout]]"
 source-paths:
   - build.gradle
@@ -54,5 +54,5 @@ The build runs on Gradle 9.7.1 (`gradle/wrapper/gradle-wrapper.properties`) and 
 
 ## Related
 
-- [[build-and-test|Build and Test]]: the commands.
+- [Build and Test](../skills/build-and-test/SKILL.md): the commands.
 - [[github-workflows|GitHub Workflows]]: what builds on `master`.

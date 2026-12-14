@@ -1,13 +1,12 @@
 ---
-name: Run a Dev Client
-description: Start a Minecraft development client with core loaded for Fabric, NeoForge or Forge. Use to see holograms or the agents menu, which no test draws.
-tags:
-  - agents/skill
-  - area/build
-related:
-  - "[[minecraft-platform]]"
-  - "[[forge-loader]]"
-updated: 2026-12-03
+name: run-dev-client
+description: Start a Minecraft development client with core loaded for Fabric, NeoForge or Forge. Use to see holograms or the agents menu, which no test draws. Use it only when AGENTS.md or the owner names it.
+metadata:
+  tags: agents/skill area/build
+  updated: "2026-12-14"
+  related:
+    - "[[minecraft-platform]]"
+    - "[[forge-loader]]"
 ---
 
 # Run a Dev Client
@@ -44,4 +43,4 @@ Starts Minecraft with core loaded as its jar would load it, in the module's igno
 
 ## Related
 
-- [[build-and-test|Build and Test]]
+- [Build and Test](../build-and-test/SKILL.md)

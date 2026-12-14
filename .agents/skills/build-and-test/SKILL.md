@@ -1,13 +1,12 @@
 ---
-name: Build and Test
-description: Build core and run its tests, for the whole build, one module or one class. Use before every pull request, since nothing runs tests on a pull request.
-tags:
-  - agents/skill
-  - area/build
-related:
-  - "[[gradle-build]]"
-  - "[[github-workflows]]"
-updated: 2026-12-03
+name: build-and-test
+description: Build core and run its tests, for the whole build, one module or one class. Use before every pull request, since nothing runs tests on a pull request. Use it only when AGENTS.md or the owner names it.
+metadata:
+  tags: agents/skill area/build
+  updated: "2026-12-14"
+  related:
+    - "[[gradle-build]]"
+    - "[[github-workflows]]"
 ---
 
 # Build and Test
@@ -55,4 +54,4 @@ Produces every module's jar and a passing JUnit 5 run.
 
 ## Related
 
-- [[run-dev-client|Run a Dev Client]]
+- [Run a Dev Client](../run-dev-client/SKILL.md)
