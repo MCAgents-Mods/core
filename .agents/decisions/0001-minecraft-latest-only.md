@@ -7,7 +7,7 @@ date: 2026-10-16
 status: accepted
 related:
   - "[[minecraft-platform]]"
-  - "[[move-minecraft-version]]"
+  - "[Move to a New Minecraft Release](../skills/move-minecraft-version/SKILL.md)"
 ---
 
 # 0001 Only the Latest Minecraft Release

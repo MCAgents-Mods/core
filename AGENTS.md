@@ -77,13 +77,13 @@ updated: 2026-12-03
 
 ## Skills
 
-- [Maintain Agent Docs](.agents/skills/agent-docs/maintain-agent-docs.md): at the start and end of every task.
-- [Connect the Shared Instruction Server](.agents/skills/agent-docs/connect-shared-instructions.md): when `lxagents-agents-base` is not listed.
-- [Run a Task Chain](.agents/skills/workflow/run-a-task-chain.md): for every multi-step request.
-- [Build and Test](.agents/skills/gradle/build-and-test.md): before every pull request.
-- [Run a Dev Client](.agents/skills/gradle/run-dev-client.md): to see holograms or the menu.
-- [Release a Version](.agents/skills/release/release-a-version.md): the last task of a chain.
-- [Move to a New Minecraft Release](.agents/skills/platforms/move-minecraft-version.md): when a new release is out on every loader.
+- [Maintain Agent Docs](.agents/skills/maintain-agent-docs/SKILL.md): at the start and end of every task.
+- [Connect the Shared Instruction Server](.agents/skills/connect-shared-instructions/SKILL.md): when `lxagents-agents-base` is not listed.
+- [Run a Task Chain](.agents/skills/run-a-task-chain/SKILL.md): for every multi-step request.
+- [Build and Test](.agents/skills/build-and-test/SKILL.md): before every pull request.
+- [Run a Dev Client](.agents/skills/run-dev-client/SKILL.md): to see holograms or the menu.
+- [Release a Version](.agents/skills/release-a-version/SKILL.md): the last task of a chain.
+- [Move to a New Minecraft Release](.agents/skills/move-minecraft-version/SKILL.md): when a new release is out on every loader.
 
 ## State and History
 
@@ -98,5 +98,5 @@ updated: 2026-12-03
 
 - Before starting a task, read Project Status, Open Work and Known Issues, and the task records that match the request.
 - Run every multi-step request as a task chain: record on `plan/{slug}` first, release on `release/{version}` last.
-- After changing the repository, update the affected `.agents/` files and add a history entry, as described in [Maintain Agent Docs](.agents/skills/agent-docs/maintain-agent-docs.md).
+- After changing the repository, update the affected `.agents/` files and add a history entry, as described in [Maintain Agent Docs](.agents/skills/maintain-agent-docs/SKILL.md).
 - Never write a session link or session identifier into anything committed or posted.
